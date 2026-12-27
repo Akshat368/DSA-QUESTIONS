@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2352-equal-row-and-column-pairs](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/2352-equal-row-and-column-pairs) |
+| [3894-traffic-signal-color](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [2409-count-days-spent-together](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/2409-count-days-spent-together) |
+| [3894-traffic-signal-color](https://github.com/Akshat368/DSA-QUESTIONS/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
